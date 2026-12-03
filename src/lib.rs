@@ -1,3 +1,4 @@
+pub mod analysis;
 pub mod edit;
 pub mod php_version;
 pub mod project;

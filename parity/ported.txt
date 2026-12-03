@@ -1,3 +1,5 @@
 # rule-id RectorClass[,RectorClass...]: the Rector rules each rule is a port of
 add-private-method-void-return-type Rector\TypeDeclaration\Rector\ClassLike\AddVoidReturnTypeWhereNoReturnRector
+add-protected-method-void-return-type Rector\TypeDeclaration\Rector\ClassLike\AddVoidReturnTypeWhereNoReturnRector
+add-public-method-void-return-type Rector\TypeDeclaration\Rector\ClassLike\AddVoidReturnTypeWhereNoReturnRector
 array-long-to-short Rector\Php54\Rector\Array_\LongArrayToShortArrayRector

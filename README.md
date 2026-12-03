@@ -50,7 +50,9 @@ Rules
 |---|---|
 | `array-long-to-short` | `array(1, 2)` => `[1, 2]` |
 | `finalize-classes-without-children` | marks a class `final` when nothing in the scanned paths extends or mocks it, and it is not a Doctrine entity |
-| `add-private-method-void-return-type` | adds `: void` to a private method that never returns a value, yields or always throws (PHP 7.1+) |
+| `add-private-method-void-return-type` | adds `: void` to a private method that never returns a value or yields, and does not always throw (PHP 7.1+) |
+| `add-protected-method-void-return-type` | the same for a protected method, unless a subclass overrides it with one returning a value, it is an empty hook in a non-final class, or it sits in or next to a trait |
+| `add-public-method-void-return-type` | the same for a public method |
 
 Development
 -----------
