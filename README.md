@@ -61,4 +61,17 @@ cargo clippy --all-targets -- -D warnings
 cargo fmt
 ```
 
+Rector parity
+-------------
+
+Every rector-src test fixture of the Rector rules listed in `parity/ported.txt` runs through the rules ported from them, on every PR. Each fixture's outcome - `match`, `skip`, `format`, `declined`, `diverge`, `overreach` or `error` - is checked against the `parity/rector-fixtures.txt` snapshot, at the rector-src commit pinned in `parity/rector-src-commit.txt`.
+
+```bash
+RECTOR_SRC=../rector-src cargo test --test parity -- --nocapture
+RECTOR_SRC=../rector-src UPDATE_SNAPSHOT=1 cargo test --test parity
+RECTOR_SRC=../rector-src RECO_SNAPSHOT=../reco/parity/rector-fixtures.txt cargo test --test parity -- --nocapture
+```
+
+The last one lists the fixtures where reco does better, the next rules to port.
+
 Each rule has fixtures in `tests/fixtures/<rule-name>/*.php.inc`: the input, then `-----` and the expected output. A fixture with no `-----` must stay unchanged.

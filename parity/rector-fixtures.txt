@@ -1,0 +1,35 @@
+# status of every rector-src fixture of the Rector rules in parity/ported.txt
+# regenerate with: RECTOR_SRC=... UPDATE_SNAPSHOT=1 cargo test --test parity
+match rules-tests/Php54/Rector/Array_/LongArrayToShortArrayRector/Fixture/fixture.php.inc
+match rules-tests/Php54/Rector/Array_/LongArrayToShortArrayRector/Fixture/multi_nested.php.inc
+skip rules-tests/Php54/Rector/Array_/LongArrayToShortArrayRector/Fixture/skip_already_short_array.php.inc
+match rules-tests/Php54/Rector/Array_/LongArrayToShortArrayRector/Fixture/spaced_array.php.inc
+match rules-tests/Php54/Rector/Array_/LongArrayToShortArrayRector/Fixture/unreachable_after_goto_label.php.inc
+declined rules-tests/TypeDeclaration/Rector/ClassLike/AddVoidReturnTypeWhereNoReturnRector/Fixture/exception.php.inc
+declined rules-tests/TypeDeclaration/Rector/ClassLike/AddVoidReturnTypeWhereNoReturnRector/Fixture/external_implicit_void_override.php.inc
+declined rules-tests/TypeDeclaration/Rector/ClassLike/AddVoidReturnTypeWhereNoReturnRector/Fixture/final_empty_method_in_non_final_class.php.inc
+declined rules-tests/TypeDeclaration/Rector/ClassLike/AddVoidReturnTypeWhereNoReturnRector/Fixture/final_methods_in_abstract_class.php.inc
+declined rules-tests/TypeDeclaration/Rector/ClassLike/AddVoidReturnTypeWhereNoReturnRector/Fixture/final_protected_method.php.inc
+declined rules-tests/TypeDeclaration/Rector/ClassLike/AddVoidReturnTypeWhereNoReturnRector/Fixture/final_protected_method_in_non_final_class.php.inc
+declined rules-tests/TypeDeclaration/Rector/ClassLike/AddVoidReturnTypeWhereNoReturnRector/Fixture/magic_invoke.php.inc
+declined rules-tests/TypeDeclaration/Rector/ClassLike/AddVoidReturnTypeWhereNoReturnRector/Fixture/never_method.php.inc
+declined rules-tests/TypeDeclaration/Rector/ClassLike/AddVoidReturnTypeWhereNoReturnRector/Fixture/parent_and_child_void.php.inc
+declined rules-tests/TypeDeclaration/Rector/ClassLike/AddVoidReturnTypeWhereNoReturnRector/Fixture/return_inside_inner_function.php.inc
+skip rules-tests/TypeDeclaration/Rector/ClassLike/AddVoidReturnTypeWhereNoReturnRector/Fixture/skip_abstract_empty_class.php.inc
+skip rules-tests/TypeDeclaration/Rector/ClassLike/AddVoidReturnTypeWhereNoReturnRector/Fixture/skip_abstract_method.php.inc
+skip rules-tests/TypeDeclaration/Rector/ClassLike/AddVoidReturnTypeWhereNoReturnRector/Fixture/skip_existing_type.php.inc
+skip rules-tests/TypeDeclaration/Rector/ClassLike/AddVoidReturnTypeWhereNoReturnRector/Fixture/skip_final_docblock.php.inc
+skip rules-tests/TypeDeclaration/Rector/ClassLike/AddVoidReturnTypeWhereNoReturnRector/Fixture/skip_from_external2.php.inc
+skip rules-tests/TypeDeclaration/Rector/ClassLike/AddVoidReturnTypeWhereNoReturnRector/Fixture/skip_nested_closure_return_in_fluent_call.php.inc
+skip rules-tests/TypeDeclaration/Rector/ClassLike/AddVoidReturnTypeWhereNoReturnRector/Fixture/skip_non_final_empty.php.inc
+skip rules-tests/TypeDeclaration/Rector/ClassLike/AddVoidReturnTypeWhereNoReturnRector/Fixture/skip_non_final_protected_method.php.inc
+skip rules-tests/TypeDeclaration/Rector/ClassLike/AddVoidReturnTypeWhereNoReturnRector/Fixture/skip_non_final_with_exception.php.inc
+skip rules-tests/TypeDeclaration/Rector/ClassLike/AddVoidReturnTypeWhereNoReturnRector/Fixture/skip_parent_only_return_void.php.inc
+skip rules-tests/TypeDeclaration/Rector/ClassLike/AddVoidReturnTypeWhereNoReturnRector/Fixture/skip_return.php.inc
+skip rules-tests/TypeDeclaration/Rector/ClassLike/AddVoidReturnTypeWhereNoReturnRector/Fixture/skip_return_of_something.php.inc
+skip rules-tests/TypeDeclaration/Rector/ClassLike/AddVoidReturnTypeWhereNoReturnRector/Fixture/skip_yield.php.inc
+declined rules-tests/TypeDeclaration/Rector/ClassLike/AddVoidReturnTypeWhereNoReturnRector/Fixture/some_class.php.inc
+declined rules-tests/TypeDeclaration/Rector/ClassLike/AddVoidReturnTypeWhereNoReturnRector/Fixture/some_trait.php.inc
+declined rules-tests/TypeDeclaration/Rector/ClassLike/AddVoidReturnTypeWhereNoReturnRector/Fixture/throws_method.php.inc
+match rules-tests/TypeDeclaration/Rector/ClassLike/AddVoidReturnTypeWhereNoReturnRector/Fixture/void_on_private_method.php.inc
+declined rules-tests/TypeDeclaration/Rector/ClassLike/AddVoidReturnTypeWhereNoReturnRector/Fixture/yield_inside_inner_function.php.inc

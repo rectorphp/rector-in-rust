@@ -19,3 +19,24 @@ jobs:
             -   run: cargo fmt --check
             -   run: cargo clippy --all-targets -- -D warnings
             -   run: cargo test
+
+    parity:
+        runs-on: ubuntu-latest
+        steps:
+            -   uses: actions/checkout@v4
+            -   uses: dtolnay/rust-toolchain@1.100
+            -   uses: Swatinem/rust-cache@v2
+
+            -   id: rector_src
+                run: echo "commit=$(cat parity/rector-src-commit.txt)" >> "$GITHUB_OUTPUT"
+
+            -   uses: actions/checkout@v4
+                with:
+                    repository: rectorphp/rector-src
+                    ref: ${{ steps.rector_src.outputs.commit }}
+                    path: rector-src
+                    sparse-checkout: rules-tests
+
+            -   run: cargo test --test parity -- --nocapture
+                env:
+                    RECTOR_SRC: rector-src
